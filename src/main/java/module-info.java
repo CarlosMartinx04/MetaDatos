@@ -8,6 +8,7 @@ module com.example.metadatos {
     requires net.synedra.validatorfx;
     requires org.kordamp.bootstrapfx.core;
     requires eu.hansolo.tilesfx;
+    requires javafx.graphics;
 
     opens com.example.metadatos to javafx.fxml;
     exports com.example.metadatos;
